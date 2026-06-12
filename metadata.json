@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise Construction Management System",
+  "description": "An enterprise management system for querying construction orders and running specialized industrial calculators like paper, printing, slitting, and boarding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
